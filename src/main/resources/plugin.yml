@@ -1,0 +1,17 @@
+name: ByteBounty
+version: 1.0.0
+main: de.bytebounty.ByteBounty
+api-version: '1.21'
+depend: [Vault]
+commands:
+  bounty:
+    description: Hauptbefehl für das Kopfgeld-System.
+    permission: bounty.use
+    usage: /bounty [set/remove/reload] <spieler> <betrag>
+permissions:
+  bounty.use:
+    description: Erlaubt das Öffnen der GUI und Setzen von Bountys.
+    default: true
+  bounty.admin:
+    description: Erlaubt das Entfernen von Bountys und Neuladen des Plugins.
+    default: op
